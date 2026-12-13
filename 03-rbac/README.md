@@ -2,7 +2,7 @@
 
 This lab simulates the implementation of Role-Based Access Control (RBAC) in Active Directory using security groups and AGDLP nesting. An IT user is assigned access to departmental shared folders based on group membership and NTFS permissions. Access testing demonstrates which folders the user can and cannot access.
 
-**Skills demonstrated:** Security Group Management, AGLDP Group Nesting, RBAC, NTFS Permissions, Shared Folder Administration, Access Control and Validation, Access Denial Troubleshooting.
+**Skills demonstrated:** Security Group Management, AGDLP Group Nesting, RBAC, NTFS Permissions, Shared Folder Administration, Access Control and Validation, Access Denial Troubleshooting.
 
 ## Project Scope
 
