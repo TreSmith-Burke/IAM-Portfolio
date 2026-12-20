@@ -18,7 +18,7 @@ Hands-on IAM projects using Active Directory, PowerShell and Microsoft Entra ID,
 
 | # | Project | Goal | Status |
 |---|---------|------|--------|
-| 4 | Automated Identity Lifecycle Management (JML) | Automate joiners, movers and leavers | In Progress |
+| 4 | JML Automation | Automate joiners, movers and leavers | In Progress |
 | 5 | AD Access Certification with PowerShell | Review who has access to what resources | Planning |
 
 ### 03 - Entra ID
