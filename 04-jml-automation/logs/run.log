@@ -1,1 +1,14 @@
+These are logs that were generated from the JML Automation in Active Directory. This is placed in a notepad on the whatever accessible drive want it stored on.
+
+2026-12-27 22:34:34 Joiner: created hjames
+2026-12-27 22:34:34 Joiner: added hjames to GG-HR
+2026-12-27 22:36:18 Mover: hjames was in HR, CN=Henry James,OU=HR,DC=lab,DC=local
+2026-12-27 22:36:19 Mover: updated hjames to IT, Support Technician
+2026-12-27 22:36:19 Mover: removed hjames from GG-HR
+2026-12-27 22:36:19 Mover: added hjames to GG-IT
+2026-12-27 22:36:19 Mover: moved hjames to OU=IT
+2026-12-27 22:39:59 Leaver: exported groups for hjames to C:\hjames_groups_20261227_223959.csv
+2026-12-27 22:39:59 Leaver: disabled hjames
+2026-12-27 22:39:59 Leaver: removed hjames from GG-IT
+2026-12-27 22:39:59 Leaver: moved hjames to DisabledUsers
 
