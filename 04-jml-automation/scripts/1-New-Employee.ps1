@@ -1,4 +1,3 @@
-
 # Joiner: reads a CSV and creates the user in the HR OU
 
 $joiner   = Import-Csv 'C:\joiner.csv'
