@@ -19,7 +19,7 @@ Hands-on IAM projects using Active Directory, PowerShell and Microsoft Entra ID,
 | # | Project | Goal | Status |
 |---|---------|------|--------|
 | 4 | [Joiner-Mover-Leaver (JML) Automation](https://github.com/TreSmith-Burke/IAM-Portfolio/tree/6506ca71f674b32b92929a6c0e415b24cc08b8e0/04-jml-automation) | Automate joiners, movers and leavers | Completed |
-| 5 | AD Access Certification with PowerShell | Review who has access to what resources | Planning |
+| 5 | AD Access Certification | Review who has access to what resources | Planning |
 
 ### 03 - Entra ID
 
