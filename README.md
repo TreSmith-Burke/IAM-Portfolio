@@ -19,13 +19,12 @@ Hands-on IAM projects using Active Directory, PowerShell and Microsoft Entra ID,
 | # | Project | Goal | Status |
 |---|---------|------|--------|
 | 4 | [Joiner-Mover-Leaver (JML) Automation](https://github.com/TreSmith-Burke/IAM-Portfolio/tree/6506ca71f674b32b92929a6c0e415b24cc08b8e0/04-jml-automation) | Automate joiners, movers and leavers | Completed |
-| 5 | AD Access Certification | Review who has access to what resources | Planning |
 
 ### 03 - Entra ID
 
 | # | Project | Goal | Status |
 |---|---------|------|--------|
-| 6 | Hybrid Identity (Entra Cloud Sync) | Connect AD to Entra ID | Planning |
-| 7 | MFA & Conditional Access | Secure- sign-ins | Plannning |
-| 8 | SSO & Provisioning | Centralize app access | Planning |
-| 9 | Access Reviews, Entitlements & PIM | Govern cloud access | Planning |
+| 5 | Hybrid Identity (Entra Cloud Sync) | Connect AD to Entra ID | Planning |
+| 6 | MFA & Conditional Access | Secure- sign-ins | Plannning |
+| 7 | SSO & Provisioning | Centralize app access | Planning |
+| 8 | Access Reviews, Entitlements & PIM | Govern cloud access | Planning |
