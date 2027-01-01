@@ -27,4 +27,5 @@ Hands-on IAM projects using Active Directory, PowerShell and Microsoft Entra ID,
 | 5 | Hybrid Identity (Entra Cloud Sync) | Connect AD to Entra ID | Planning |
 | 6 | MFA & Conditional Access | Secure sign-ins | Planning |
 | 7 | SSO & Provisioning | Centralize app access | Planning |
-| 8 | Access Reviews, Entitlements & PIM | Govern cloud access | Planning |
+| 8 | Workload Identities & App Permissions | Secure app and service access	 | Planning
+| 9 | Access Reviews, Entitlements & PIM | Govern cloud access | Planning |
